@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="246" viewBox="0 0 1080 246" role="img" aria-labelledby="title">
+<title id="title">Pratap Singh Sisodiya — Full Stack &amp; AI Engineer</title>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#080e15"/><stop offset=".5" stop-color="#1a535d"/><stop offset=".78" stop-color="#69c1a6"/><stop offset="1" stop-color="#072534"/></linearGradient>
+ <linearGradient id="fade"><stop stop-color="#080e15"/><stop offset=".43" stop-color="#080e15"/><stop offset=".7" stop-color="#080e15" stop-opacity="0"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#ffe1a4" stop-opacity=".65"/><stop offset="1" stop-color="#ffd38f" stop-opacity="0"/></radialGradient>
+ <path id="tree" d="M0 0l-8 25 4-1-9 20 6-2-11 24 8-3-13 25 20-4v12h6V84l20 4-13-25 8 3L7 42l6 2-9-20 4 1Z"/>
+ <clipPath id="frame"><rect width="1080" height="246" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1080" height="246" fill="url(#sky)"/>
+<circle cx="857" cy="118" r="135" fill="url(#light)"/>
+<circle cx="857" cy="118" r="46" fill="#ffebb9"/>
+<path fill="#fff6d9" d="M664 43h3v3h-3zm62 33h2v2h-2zm94-47h3v3h-3zm118 49h2v2h-2zm67-46h3v3h-3zm-233 6h2v2h-2zm-88 74h2v2h-2zm356-44h2v2h-2zM754 49l2 6 6 2-6 2-2 6-2-6-6-2 6-2zm168-24 2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+<path fill="#29616a" d="M490 182l155-71 39 25 59-39 95 65 48-40 31 16 71-51 92 71v34H490Z"/>
+<path fill="#173f4b" d="M500 90l138 50 52-18 104 55 39-10 30 12 89-48 39 16 89-42v88H500Z"/>
+<path fill="#0b2732" d="M520 97l283 97H520zm560 19L908 194h172z"/>
+<path stroke="#ffdfa0" opacity=".7" stroke-width="3" d="M821 196h70m-52 6h40m-65 6h52m-26 7h44m-38 7h13"/>
+<g fill="#070f17">
+<path d="M520 167l308 79H520zm560-6L882 246h198z"/>
+<use xlink:href="#tree" transform="translate(598 16) scale(2)"/>
+<use xlink:href="#tree" transform="translate(653 60) scale(1.6)"/>
+<use xlink:href="#tree" transform="translate(695 109) scale(1.15)"/>
+<use xlink:href="#tree" transform="translate(724 140) scale(0.86)"/>
+<use xlink:href="#tree" transform="translate(749 173) scale(0.64)"/>
+<use xlink:href="#tree" transform="translate(963 144) scale(0.88)"/>
+<use xlink:href="#tree" transform="translate(993 91) scale(1.35)"/>
+<use xlink:href="#tree" transform="translate(1040 32) scale(2)"/>
+<use xlink:href="#tree" transform="translate(1079 58) scale(1.8)"/>
+</g>
+<rect width="1080" height="246" fill="url(#fade)"/>
+<g font-family="Arial, sans-serif">
+ <text x="49" y="102" font-size="51" font-weight="700" letter-spacing="-2" fill="#f3f8fa">Pratap Singh Sisodiya<tspan fill="#79f1c5">.</tspan></text>
+ <text x="51" y="157" font-size="28" fill="#79f1c5" font-family="monospace">&gt; Full Stack &amp; AI Engineer_</text>
+</g></g></svg>
