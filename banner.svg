@@ -1,6 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="246" viewBox="0 0 1080 246" role="img" aria-labelledby="title">
 <title id="title">Pratap Singh Sisodiya — Full Stack &amp; AI Engineer</title>
+<style>
+@keyframes daylight{0%,12%,100%{opacity:0}40%,65%{opacity:1}}
+@keyframes stars{0%,100%{opacity:1}40%,66%{opacity:0}}
+@keyframes rise{0%,100%{transform:translateY(25px)}50%{transform:translateY(-46px)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes shimmer{50%{transform:translateX(12px);opacity:.28}}
+.day{animation:daylight 24s ease-in-out infinite}
+.stars{animation:stars 24s ease-in-out infinite}
+.sun{animation:rise 24s ease-in-out infinite}
+.cursor{animation:blink 1.3s steps(1) infinite}
+.water{animation:shimmer 4s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.day{opacity:0}}
+</style>
 <defs>
+<linearGradient id="day" x2="0" y2="1"><stop stop-color="#489cce"/><stop offset=".65" stop-color="#ffce8e"/><stop offset="1" stop-color="#418e94"/></linearGradient>
  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#080e15"/><stop offset=".5" stop-color="#1a535d"/><stop offset=".78" stop-color="#69c1a6"/><stop offset="1" stop-color="#072534"/></linearGradient>
  <linearGradient id="fade"><stop stop-color="#080e15"/><stop offset=".43" stop-color="#080e15"/><stop offset=".7" stop-color="#080e15" stop-opacity="0"/></linearGradient>
  <radialGradient id="light"><stop stop-color="#ffe1a4" stop-opacity=".65"/><stop offset="1" stop-color="#ffd38f" stop-opacity="0"/></radialGradient>
@@ -9,13 +23,15 @@
 </defs>
 <g clip-path="url(#frame)">
 <rect width="1080" height="246" fill="url(#sky)"/>
-<circle cx="857" cy="118" r="135" fill="url(#light)"/>
+<rect class="day" width="1080" height="246" fill="url(#day)"/>
+<g class="sun"><circle cx="857" cy="118" r="135" fill="url(#light)"/>
 <circle cx="857" cy="118" r="46" fill="#ffebb9"/>
-<path fill="#fff6d9" d="M664 43h3v3h-3zm62 33h2v2h-2zm94-47h3v3h-3zm118 49h2v2h-2zm67-46h3v3h-3zm-233 6h2v2h-2zm-88 74h2v2h-2zm356-44h2v2h-2zM754 49l2 6 6 2-6 2-2 6-2-6-6-2 6-2zm168-24 2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+<circle class="day" cx="857" cy="118" r="46" fill="#fffac6"/></g>
+<path class="stars" fill="#fff6d9" d="M664 43h3v3h-3zm62 33h2v2h-2zm94-47h3v3h-3zm118 49h2v2h-2zm67-46h3v3h-3zm-233 6h2v2h-2zm-88 74h2v2h-2zm356-44h2v2h-2zM754 49l2 6 6 2-6 2-2 6-2-6-6-2 6-2zm168-24 2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
 <path fill="#29616a" d="M490 182l155-71 39 25 59-39 95 65 48-40 31 16 71-51 92 71v34H490Z"/>
 <path fill="#173f4b" d="M500 90l138 50 52-18 104 55 39-10 30 12 89-48 39 16 89-42v88H500Z"/>
 <path fill="#0b2732" d="M520 97l283 97H520zm560 19L908 194h172z"/>
-<path stroke="#ffdfa0" opacity=".7" stroke-width="3" d="M821 196h70m-52 6h40m-65 6h52m-26 7h44m-38 7h13"/>
+<path class="water" stroke="#ffdfa0" opacity=".7" stroke-width="3" d="M821 196h70m-52 6h40m-65 6h52m-26 7h44m-38 7h13"/>
 <g fill="#070f17">
 <path d="M520 167l308 79H520zm560-6L882 246h198z"/>
 <use xlink:href="#tree" transform="translate(598 16) scale(2)"/>
@@ -31,5 +47,5 @@
 <rect width="1080" height="246" fill="url(#fade)"/>
 <g font-family="Arial, sans-serif">
  <text x="49" y="102" font-size="51" font-weight="700" letter-spacing="-2" fill="#f3f8fa">Pratap Singh Sisodiya<tspan fill="#79f1c5">.</tspan></text>
- <text x="51" y="157" font-size="28" fill="#79f1c5" font-family="monospace">&gt; Full Stack &amp; AI Engineer_</text>
-</g></g></svg>
+ <text x="51" y="157" font-size="28" fill="#79f1c5" font-family="monospace">&gt; Full Stack &amp; AI Engineer<tspan class="cursor">_</tspan></text>
+<circle cx="56" cy="198" r="5" fill="#79f1c5"/><text x="72" y="204" font-size="17" letter-spacing="1.5" fill="#d4e3e9">OPEN TO WORK  ·  RAJASTHAN, INDIA</text></g></g></svg>
