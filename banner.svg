@@ -12,11 +12,30 @@
 .cursor{animation:blink 1.3s steps(1) infinite}
 .water{animation:shimmer 4s ease-in-out infinite}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.day{opacity:0}}
+
+@keyframes reveal{0%,97%,100%{transform:scaleX(0)}24%,81%{transform:scaleX(1)}}
+@keyframes moveCaret{0%,97%,100%{transform:translateX(0)}24%,81%{transform:translateX(var(--end))}}
+@keyframes cycle{0%,33.32%{opacity:1}33.33%,100%{opacity:0}}
+@keyframes streak{0%,12%,100%{opacity:0;transform:translate(0,0)}15%{opacity:1}22%{opacity:0;transform:translate(-186px,85px)}}
+@keyframes fly{0%,100%{opacity:0}40%{opacity:.95;transform:translate(12px,-15px)}75%{opacity:.3;transform:translate(-6px,-23px)}}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(155px)}}
+@keyframes ping{0%{transform:scale(1);opacity:.65}80%,100%{transform:scale(2.7);opacity:0}}
+.r1,.r2,.meteor,.pulse{opacity:0}
+.caret{transform:translateX(var(--end))}
+@media(prefers-reduced-motion:no-preference){
+.typing{animation:reveal 6s infinite}
+.caret{animation:moveCaret 6s infinite}
+.role{animation:cycle 18s linear infinite}
+.meteor{animation:streak 12s linear infinite}
+.fly{animation:fly 5s ease-in-out infinite}
+.clouds{animation:drift 24s linear infinite}
+.pulse{animation:ping 3s ease-out infinite}
+}
 </style>
 <defs>
 <linearGradient id="day" x2="0" y2="1"><stop stop-color="#489cce"/><stop offset=".65" stop-color="#ffce8e"/><stop offset="1" stop-color="#418e94"/></linearGradient>
  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#080e15"/><stop offset=".5" stop-color="#1a535d"/><stop offset=".78" stop-color="#69c1a6"/><stop offset="1" stop-color="#072534"/></linearGradient>
- <linearGradient id="fade"><stop stop-color="#080e15"/><stop offset=".43" stop-color="#080e15"/><stop offset=".7" stop-color="#080e15" stop-opacity="0"/></linearGradient>
+ <linearGradient id="fade"><stop stop-color="#080e15"/><stop offset=".49" stop-color="#080e15"/><stop offset=".7" stop-color="#080e15" stop-opacity="0"/></linearGradient>
  <radialGradient id="light"><stop stop-color="#ffe1a4" stop-opacity=".65"/><stop offset="1" stop-color="#ffd38f" stop-opacity="0"/></radialGradient>
  <path id="tree" d="M0 0l-8 25 4-1-9 20 6-2-11 24 8-3-13 25 20-4v12h6V84l20 4-13-25 8 3L7 42l6 2-9-20 4 1Z"/>
  <clipPath id="frame"><rect width="1080" height="246" rx="18"/></clipPath>
@@ -28,6 +47,8 @@
 <circle cx="857" cy="118" r="46" fill="#ffebb9"/>
 <circle class="day" cx="857" cy="118" r="46" fill="#fffac6"/></g>
 <path class="stars" fill="#fff6d9" d="M664 43h3v3h-3zm62 33h2v2h-2zm94-47h3v3h-3zm118 49h2v2h-2zm67-46h3v3h-3zm-233 6h2v2h-2zm-88 74h2v2h-2zm356-44h2v2h-2zM754 49l2 6 6 2-6 2-2 6-2-6-6-2 6-2zm168-24 2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+<g class="stars"><g class="meteor"><path d="M911 4l-73 34" stroke="#fff9d6" stroke-width="1.5"/><circle cx="838" cy="38" r="2.8" fill="white"/></g></g>
+<g class="day"><path class="clouds" stroke="#fffae5" stroke-width="4" opacity=".55" d="M580 70h102m-69-7h42m211 24h121m-89-7h50"/></g>
 <path fill="#29616a" d="M490 182l155-71 39 25 59-39 95 65 48-40 31 16 71-51 92 71v34H490Z"/>
 <path fill="#173f4b" d="M500 90l138 50 52-18 104 55 39-10 30 12 89-48 39 16 89-42v88H500Z"/>
 <path fill="#0b2732" d="M520 97l283 97H520zm560 19L908 194h172z"/>
@@ -44,8 +65,11 @@
 <use xlink:href="#tree" transform="translate(1040 32) scale(2)"/>
 <use xlink:href="#tree" transform="translate(1079 58) scale(1.8)"/>
 </g>
-<rect width="1080" height="246" fill="url(#fade)"/>
+<g class="stars" fill="#fff0a5"><circle class="fly" cx="659" cy="133" r="1" style="animation-delay:-0s"/><circle class="fly" cx="742" cy="186" r="1.45" style="animation-delay:-1.21s"/><circle class="fly" cx="825" cy="139" r="1.9" style="animation-delay:-2.42s"/><circle class="fly" cx="908" cy="192" r="1" style="animation-delay:-3.63s"/><circle class="fly" cx="991" cy="145" r="1.45" style="animation-delay:-4.84s"/><circle class="fly" cx="693" cy="198" r="1.9" style="animation-delay:-6.05s"/><circle class="fly" cx="776" cy="151" r="1" style="animation-delay:-7.26s"/><circle class="fly" cx="859" cy="204" r="1.45" style="animation-delay:-8.469999999999999s"/><circle class="fly" cx="942" cy="157" r="1.9" style="animation-delay:-9.68s"/><circle class="fly" cx="1025" cy="210" r="1" style="animation-delay:-10.89s"/><circle class="fly" cx="727" cy="163" r="1.45" style="animation-delay:-12.1s"/><circle class="fly" cx="810" cy="216" r="1.9" style="animation-delay:-13.309999999999999s"/><circle class="fly" cx="893" cy="169" r="1" style="animation-delay:-14.52s"/><circle class="fly" cx="976" cy="222" r="1.45" style="animation-delay:-15.73s"/><circle class="fly" cx="678" cy="175" r="1.9" style="animation-delay:-16.939999999999998s"/></g><rect width="1080" height="246" fill="url(#fade)"/>
 <g font-family="Arial, sans-serif">
  <text x="49" y="102" font-size="51" font-weight="700" letter-spacing="-2" fill="#f3f8fa">Pratap Singh Sisodiya<tspan fill="#79f1c5">.</tspan></text>
- <text x="51" y="157" font-size="28" fill="#79f1c5" font-family="monospace">&gt; Full Stack &amp; AI Engineer<tspan class="cursor">_</tspan></text>
+ <g fill="#79f1c5" font-family="monospace" font-size="28"><text x="51" y="157">&gt;</text><g transform="translate(85 127)"><g class="role r0" style="animation-delay:-18s"><clipPath id="clip0"><rect class="typing" style="animation-timing-function:steps(24)" width="408" height="42"/></clipPath><text x="0" y="30" textLength="408" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip0)">Full Stack &amp; AI Engineer</text><g class="typing" style="animation-timing-function:steps(24)"><path d="M0 35H408" stroke="none"/></g><g class="caret" style="--end:408px;animation-timing-function:steps(24)"><rect class="cursor" y="32" width="15" height="3"/></g></g>
+<g class="role r1" style="animation-delay:-12s"><clipPath id="clip1"><rect class="typing" style="animation-timing-function:steps(23)" width="391" height="42"/></clipPath><text x="0" y="30" textLength="391" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip1)">Building real-time apps</text><g class="typing" style="animation-timing-function:steps(23)"><path d="M0 35H391" stroke="none"/></g><g class="caret" style="--end:391px;animation-timing-function:steps(23)"><rect class="cursor" y="32" width="15" height="3"/></g></g>
+<g class="role r2" style="animation-delay:-6s"><clipPath id="clip2"><rect class="typing" style="animation-timing-function:steps(19)" width="323" height="42"/></clipPath><text x="0" y="30" textLength="323" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip2)">Exploring AI search</text><g class="typing" style="animation-timing-function:steps(19)"><path d="M0 35H323" stroke="none"/></g><g class="caret" style="--end:323px;animation-timing-function:steps(19)"><rect class="cursor" y="32" width="15" height="3"/></g></g></g></g><g transform="translate(56 198)"><circle class="pulse" r="5" fill="none" stroke="#79f1c5"/></g>
 <circle cx="56" cy="198" r="5" fill="#79f1c5"/><text x="72" y="204" font-size="17" letter-spacing="1.5" fill="#d4e3e9">OPEN TO WORK  ·  RAJASTHAN, INDIA</text></g></g></svg>
+

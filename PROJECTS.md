@@ -10,7 +10,10 @@ I built an offline-capable billing app for Indian businesses. It calculates CGST
 
 The part I focused on was what happens *after* an invoice goes out. A customer can pay through a Razorpay UPI link. A webhook updates the invoice status, so the business can see which invoices still need a WhatsApp reminder.
 
-![An invoice generates a Razorpay payment link. A payment webhook updates the invoice status.](./assets/billing.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/billing-still.svg">
+  <img width="100%" src="./assets/billing.svg" alt="An invoice generates a Razorpay payment link. A payment webhook updates the invoice status.">
+</picture>
 
 `Next.js` `TypeScript` `PostgreSQL` `Razorpay` `WhatsApp API`
 
@@ -25,7 +28,10 @@ A search for a product code needs an exact match. A question about a policy migh
 - **Ranking** — Reciprocal rank fusion combines the two lists using each passage’s position. This avoids comparing a text relevance score directly with a vector distance.
 - **Delivery** — Server-sent events stream the answer to the web interface as it’s generated.
 
-![The same scoped query goes to keyword and vector search. Reciprocal rank fusion merges the results into one ranked list.](./assets/retrieval.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/retrieval-still.svg">
+  <img width="100%" src="./assets/retrieval.svg" alt="The same scoped query goes to keyword and vector search. Reciprocal rank fusion merges the results into one ranked list.">
+</picture>
 
 `Python` `Django` `PostgreSQL` `pgvector` `Celery` `Redis` `Next.js`
 

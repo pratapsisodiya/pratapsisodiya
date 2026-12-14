@@ -44,7 +44,9 @@ text{font-family:Arial,sans-serif}
 @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 .snake{animation:slither 39s linear infinite;stroke-linecap:round;stroke-linejoin:round;fill:none}
 .bar{animation:grow 1.1s ease-out}
-@media(prefers-reduced-motion:reduce){.snake,.bar{animation:none}}
+@keyframes spark{0%,100%{opacity:.25}50%{opacity:.98}}
+.spark{animation:spark 2.8s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.snake,.bar,.spark{animation:none}}
 </style>
 <rect width="1010" height="342" rx="18" fill="#091219"/>
 <g fill="#a6bbc5" font-size="15">
@@ -53,6 +55,7 @@ text{font-family:Arial,sans-serif}
 ${months.join('')}
 ${paths.map((d,i)=>'<path d="'+d+'" fill="'+colors[i]+'"/>').join('\n')}
 <svg x="24" y="70" width="962" height="132" viewBox="24 70 962 132" overflow="hidden">
+<g class="spark"><path class="snake" d="${route}" stroke="#9effda" stroke-width="5" stroke-dasharray="1 14 1 20 1 22 1 9000" style="animation-delay:-2.52s"/></g>
 ${['#a990ff','#c7b4ff','#eee4ff','#ffce79'].map((color,i)=>'<path class="snake" d="'+route+'" stroke="'+color+'" stroke-width="'+(i===3?14:10)+'" stroke-dasharray="'+[76,52,24,2][i]+' 9000" style="animation-delay:-'+(3+i*.139)+'s"/>').join('')}
 </svg>
 <path d="M31 222H979" stroke="#243740"/>
@@ -62,3 +65,5 @@ ${stats}
 </g></svg>`
 console.log(active,days.at(-1).date,top)
 await writeFile('assets/activity.svg',svg+'\n')
+
+await writeFile('assets/activity-still.svg',svg.replace('</style>','*{animation:none!important}</style>')+'\n')

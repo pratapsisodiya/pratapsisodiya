@@ -1,4 +1,9 @@
-[![Pratap Singh Sisodiya — Full Stack & AI Engineer](./banner.svg)](https://pratap-sisodiya-dev.vercel.app/)
+<a href="https://pratap-sisodiya-dev.vercel.app/">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./banner-still.svg">
+  <img width="100%" src="./banner.svg" alt="Pratap Singh Sisodiya — Full Stack &amp; AI Engineer">
+</picture>
+</a>
 
 <p align="center">
   <strong><a href="https://pratap-sisodiya-dev.vercel.app/">Portfolio</a></strong> &nbsp; · &nbsp;
@@ -24,7 +29,12 @@ I’m **Pratap**. I build web apps, real-time services, and AI search tools. My 
 
 ## GitHub activity
 
-[![Animated contribution snake and top languages by public repository count](./assets/activity.svg)](https://github.com/pratapsisodiya?tab=repositories)
+<a href="https://github.com/pratapsisodiya?tab=repositories">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/activity-still.svg">
+  <img width="100%" src="./assets/activity.svg" alt="Animated contribution snake and top languages by public repository count">
+</picture>
+</a>
 
 ## Engineering background
 
